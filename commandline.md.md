@@ -31,7 +31,6 @@ ssh-keygen will allow you to generate keys, for passwordless login (if the admin
 
 [Custom command line scripts](Commands in path)
 
-
 PATH, PYTHONPATH, LD_MODULE_PATH are useful environment variables. `module` is probably the best tool to edit these. Be very careful messing with these, it can cause compilation problems, if the wrong libraries are being used. Robert in SCC is setting up `spack`, a newer way of handling it. See Slack.
 
 Piping (`|`):
