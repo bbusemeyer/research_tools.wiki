@@ -10,7 +10,7 @@ How to change history size (TODO)
 
 Exporting bash functions is better than alias, as it is accessible outside of the bash command line. 
 
-.ssh/config lets you avoid entering in addresses, i.e. ‘ssh rusty’ will work. See ‘Host’ keyword.
+`.ssh/config` lets you avoid entering in addresses, i.e. ‘ssh rusty’ will work. See ‘Host’ keyword.
 What the lines do (TODO)
 
 Proxy-jump to iterate login commands (a la Bryan)
