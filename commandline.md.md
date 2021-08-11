@@ -36,15 +36,19 @@ PATH, PYTHONPATH, LD_MODULE_PATH are useful environment variables. `module` is p
 Piping (`|`):
 ls -1 scripts_sweep/*.slurm.sh | xargs -L 1 sbatch
 
-Using ticks (OR $(...) ) to save the results.
+Using ticks (OR `$(...)` ) to save the results.
+```
 all_py_files=`ls */*py`          # OR  all_py_files=$(ls */*py)
 echo $all_py_files
+```
 
 Bash alias/functions. E.g. show git branch on prompt (PS1)
+```
 parse_git_branch () {
   git branch 2> /dev/null | sed -e '/^[^*]/d' -e 's/* \(.*\)/ (\1) / '
 }
 PS1='[\u@\h \W]$(parse_git_branch)\$ '
+```
 # ZSH
 
 Bash superset. ‘Oh my ZSH’ on github, package manager. Grep automatically at the shell.
