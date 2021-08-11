@@ -1,4 +1,5 @@
-Bash/command line
+# Bash/command line
+
 You should know about .bashrc, .bash_profile. The .bash_profile is loaded only on non-interactive sessions. You can customize everything, people have examples online.
 
 `!py` will run last command starting with ‘py’.
@@ -55,6 +56,8 @@ parse_git_branch () {
   git branch 2> /dev/null | sed -e '/^[^*]/d' -e 's/* \(.*\)/ (\1) / '
 }
 PS1='[\u@\h \W]$(parse_git_branch)\$ '
-ZSH
+# ZSH
+
 Bash superset. ‘Oh my ZSH’ on github, package manager. Grep automatically at the shell.
-TCSHRC
+
+# TCSHRC
